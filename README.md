@@ -32,7 +32,7 @@ Serverless batch job orchestration at scale. Demonstrates cost-effective compute
 ## 📫 Let's Connect
 
 - 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/humayunzia/)
-- 📧 Open to opportunities within AWS architecture and DevOps and AI native infrastructures.
+- 📧 Open to opportunities within AWS architecture, DevOps and AI native infrastructures.
 
 ---
 
