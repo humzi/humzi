@@ -28,17 +28,11 @@ Serverless batch job orchestration at scale. Demonstrates cost-effective compute
 - **Observability & logging** architecture (OpenTelemetry, CloudWatch)
 - Security automation with AWS WAF, IAM, and ABAC patterns
 
-## 🎯 Currently
-
-- Building **danzo.se** - helping SaaS startups architect and optimize their AWS infrastructure
-- Exploring advanced AWS patterns: Control Tower customizations, Service Catalog, and organizational governance
-- Creating educational content for cloud engineers and DevOps practitioners
 
 ## 📫 Let's Connect
 
-- 🌐 Website: [danzo.se](https://danzo.se)
 - 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/humayunzia/)
-- 📧 Open to consulting opportunities for AWS architecture and DevOps transformation
+- 📧 Open to opportunities within AWS architecture and DevOps and AI native infrastructures.
 
 ---
 
